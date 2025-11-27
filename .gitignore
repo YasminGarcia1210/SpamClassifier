@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models
+*.pkl
+
+# Data
+data/
+!data/.gitkeep
+
+# Environment
+.env
+.venv
+env/
+venv/
